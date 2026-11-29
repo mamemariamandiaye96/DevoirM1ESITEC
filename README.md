@@ -56,6 +56,18 @@ lib/
 * **Écran Compteur :** Illustration de la gestion d'état locale via `StatefulWidget` et `setState()`.
 
 ---
+---
+
+## Difficultés Rencontrées et Solutions Apportées
+
+1. **Affichage des images distantes sur Flutter Web (`Failed to detect image file format` / blocage CORS) :**
+   * *Problème :* Lors de l'exécution sur navigateur (Microsoft Edge), les URLs génériques de placeholders renvoyaient soit une page HTML (erreur de format d'image), soit étaient bloquées par la politique de sécurité CORS du moteur de rendu Web.
+   * *Solution :* Utilisation d'URLs directes pointant vers des fichiers images valides et compatibles CORS, combinée à l'ajout d'un `errorBuilder` sur les widgets `Image.network` pour garantir un affichage de secours propre en cas de latence réseau.
+
+2. **Délai d'attachement du débogueur sous Microsoft Edge (`about:blank`) :**
+   * *Problème :* Le lancement direct avec `flutter run -d edge` pouvait figer la fenêtre du navigateur sur `about:blank`.
+   * *Solution :* Utilisation du serveur de développement local (`flutter run -d web-server --web-port 8080`) permettant un démarrage rapide et un rechargement à chaud (*Hot Restart*) fluide.
+
 
 ## Prérequis et Installation
 
