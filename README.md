@@ -61,7 +61,7 @@ lib/
 
 1. **Cloner le dépôt :**
    ```bash
-   git clone <url-de-votre-depot-github>
+   git clone https://github.com/mamemariamandiaye96/DevoirM1ESITEC
    cd app_api_rest_boutique
    ```
 
